@@ -1,0 +1,17 @@
+node_modules/
+client/dist/
+server/data/profiles.json
+Source-Code/server/profiles.json
+.env
+*.log
+.DS_Store
+Thumbs.db
+
+# Android signing secrets & local SDK paths
+*.jks
+*.keystore
+**/keystore.properties
+**/android/local.properties
+**/android/app/build/
+**/android/build/
+**/android/.gradle/

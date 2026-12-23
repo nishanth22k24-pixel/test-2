@@ -1,0 +1,135 @@
+﻿/* ===========================================
+   SeatRight - Global styles
+   =========================================== */
+
+:root {
+  /* Brand palette */
+  --teal-800: #1a4f45;
+  --teal-700: #1f5f54;
+  --teal-600: #2a7468;
+  --teal-500: #2f7a6b;
+  --teal-400: #5aa995;
+  --teal-100: #e8f3f0;
+  --teal-50: #f2f8f6;
+
+  --ink: #24312e;
+  --ink-muted: #5d6b67;
+  --bg: #fbf9f6;
+  --bg-soft: #f6f8f7;
+  --bg-tint: #f2f7f5;
+  --line: #e3e8e6;
+  --coral: #e07a5f;
+  --amber: #d9a83a;
+
+  --shadow-sm: 0 1px 2px rgba(36, 49, 46, 0.04), 0 4px 10px rgba(36, 49, 46, 0.03);
+  --shadow: 0 8px 24px rgba(36, 49, 46, 0.08), 0 2px 6px rgba(36, 49, 46, 0.04);
+  --shadow-lg: 0 16px 40px rgba(36, 49, 46, 0.1), 0 4px 10px rgba(36, 49, 46, 0.04);
+
+  --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  --max-w: 1200px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--bg);
+  min-width: 320px;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img, svg {
+  display: block;
+}
+
+a {
+  color: var(--teal-700);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4 {
+  text-wrap: balance;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Utility */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  z-index: 10000;
+}
+.skip-link:focus {
+  position: fixed;
+  left: 16px;
+  top: 16px;
+  width: auto;
+  height: auto;
+  padding: 12px 20px;
+  background: var(--teal-700);
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  outline: 2px solid var(--teal-400);
+  outline-offset: 2px;
+}
+
+/* Scroll offset for sticky header */
+[id] {
+  scroll-margin-top: 88px;
+}
+
+/* Selection */
+::selection {
+  background: #d7ece6;
+  color: var(--ink);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

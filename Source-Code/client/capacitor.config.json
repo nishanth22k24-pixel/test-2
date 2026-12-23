@@ -1,0 +1,11 @@
+{
+  "appId": "com.seatright.app",
+  "appName": "SeatRight",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0F2E3D"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

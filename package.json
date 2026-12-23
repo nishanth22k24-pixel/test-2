@@ -1,0 +1,12 @@
+{
+  "name": "seatright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SeatRight — responsive child car-seat guide with React frontend and Express API",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "npm --prefix Source-Code/client run build",
+    "start": "npm --prefix Source-Code/server start",
+    "install:all": "npm --prefix Source-Code/server install && npm --prefix Source-Code/client install"
+  }
+}

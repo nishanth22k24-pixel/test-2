@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# SeatRight
 
 A responsive child car-seat guide application with a React + Vite frontend and a Node.js/Express backend.
@@ -54,3 +55,6 @@ Set `PORT` to change the API port, or `VITE_API_URL` to point the frontend at a 
 ## Safety disclaimer
 
 SeatRight provides general educational information and is not a substitute for the car seat manufacturer's instructions, your vehicle manual, local laws, or an in-person check by a certified Child Passenger Safety Technician (CPST).
+=======
+# test-2
+>>>>>>> e9f68dd7a2d3059023650549bf10202bf65f91cb
